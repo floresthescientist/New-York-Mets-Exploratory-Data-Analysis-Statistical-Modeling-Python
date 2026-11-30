@@ -19,7 +19,7 @@ Who were the best offensive players in Mets history, how rare are elite seasons,
 
 ## Data
 
-- **Source:** [Confirm and name your source here. The column names match the public "New York Mets Batting & Pitching (1962-2023)" dataset on Gigasheet.]
+- **Source:** [New York Mets Batting & Pitching (1962-2023)](https://www.kaggle.com/datasets/mattop/new-york-mets-batting-and-pitching-1962-2023) on Kaggle (batting file)
 - **Size:** 2,728 player-season records with 31 columns, reduced to 10 relevant columns
 - **Filter:** Seasons with fewer than 250 at-bats were removed, leaving 556 qualifying seasons from 220 players.
 - **Quality checks:** No missing values and no duplicate rows
@@ -39,8 +39,13 @@ Who were the best offensive players in Mets history, how rare are elite seasons,
 
 ## Visuals
 
+**Distribution of OPS for qualifying seasons (250+ at-bats)**
+
 ![OPS distribution](images/ops_distribution.png)
-![Top 10 players by average OPS](images/top10_players.png)
+
+**Average runs, doubles and home runs for the top 10 players by OPS**
+
+![Average offensive stats for the top 10 players by OPS](images/top10_players.png)
 
 ## How to run
 
